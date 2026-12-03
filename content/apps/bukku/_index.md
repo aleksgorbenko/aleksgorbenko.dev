@@ -130,6 +130,7 @@ body = """
 - **You choose.** Grant access one browser at a time, and take it back whenever you like in Settings.
 - **It stays local.** Bukku reads your browsers' own files on your Mac. No account, no cloud, no telemetry.
 - **It works offline.** Search keeps working with no internet connection.
+- **Optional:** turn on anonymous crash reports in Bukku Settings to help improve stability.
 """
 image = "images/website-privacy_1440x1080.webp"
 alt = "Browser access, granted one browser at a time"
