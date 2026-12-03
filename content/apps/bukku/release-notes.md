@@ -4,6 +4,23 @@ draft = false
 weight = 1
 +++
 
+## 1.3.0
+
+3 December 2026
+
+### New
+
+- 🛡️ Share anonymous crash reports: turn it on in Settings › General › Privacy to send anonymous crash reports. Off by default.
+
+### Improved
+
+- ✨ Bookmarks are read again each time you open the launcher, so new ones show up straight away.
+
+### Fixed
+
+- 🐛 The App Store purchase sheet correctly appears in front of the Activate window.
+- 🐛 Fixed launcher "lower" position on screen, so the footer is not overflowing.
+
 ## 1.2.0
 
 17 November 2026
