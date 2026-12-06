@@ -4,6 +4,26 @@ draft = false
 weight = 1
 +++
 
+## 1.4.0
+
+6 December 2026
+
+### New
+
+- ⌨️ Command-line tool: search open tabs, bookmarks and history from Terminal with `bukku search`, `bukku tabs`, `bukku bookmarks` and `bukku history`. `bukku --version` prints the app version. Set it up in Settings › Advanced.
+
+### Improved
+
+- ✨ Built-in launcher commands have consistent names; Settings commands start with /settings-.
+- ✨ The menu bar shows only the Bukku and Help menus.
+- ✨ With crash reports on, Bukku also reports when a browser changes its data format.
+
+### Fixed
+
+- 🐛 Switching to a tab brings its browser to the front again.
+- 🐛 Settings opens in front when you press ⌘, and leaves the Dock when you close it.
+- 🐛 Return in the launcher runs the selected item once.
+
 ## 1.3.0
 
 3 December 2026
