@@ -158,10 +158,12 @@ image = "images/website-commands_1440x1080.webp"
 alt = "The command list, opened by typing a slash"
 commands = [
   { token = "/settings", symbol = "gear", text = "Open Bukku Settings" },
-  { token = "/appearance", symbol = "paintpalette", text = "Open Appearance settings: theme and launcher position" },
-  { token = "/permissions", symbol = "lock.shield", text = "Open Permissions: grant or remove browser access" },
+  { token = "/settings-appearance", symbol = "paintpalette", text = "Open Appearance settings: theme and launcher position" },
+  { token = "/settings-permissions", symbol = "lock.shield", text = "Open Permissions: grant or remove browser access" },
+  { token = "/settings-advanced", symbol = "slider.horizontal.3", text = "Open Advanced settings: set up the command-line tool" },
   { token = "/about", symbol = "info.circle", text = "Show the version and links" },
   { token = "/onboarding", symbol = "hand.wave", text = "Show the welcome tour again" },
+  { token = "/licence", symbol = "key", text = "Open Licence settings (direct download version)", direct = true },
   { token = "/check-updates", symbol = "arrow.triangle.2.circlepath", text = "Check for updates (direct download version)", direct = true },
   { token = "/quit", symbol = "power", text = "Quit Bukku" },
   { token = "/review", symbol = "star.bubble", text = "Write a review on the App Store (App Store version)" },
@@ -169,24 +171,22 @@ commands = [
 
 [[more]]
 id = "cli"
-direct = true
 eyebrow = "Command line"
 title = "Command Line Interface"
-summary = "Script Bukku from Terminal with the same four actions as Shortcuts. JSON by default, `--output csv` for CSV."
+summary = "Script Bukku from Terminal with the same four actions as Shortcuts, as JSON or CSV."
 body = """
-Turn on **Settings › General › Command-line tool**, then:
+Copy the command from **Settings › Advanced**, run it once in Terminal, then:
 
 ```bash {linenos=false}
 # Search tabs, bookmarks and history
-bukku search github
+bukku search swift
 
 # Tabs, bookmarks or history, optionally filtered
 bukku tabs
 bukku bookmarks docs
-bukku history github --limit 20
+bukku history swift --limit 20
 ```
 """
-footnote = "Not in the App Store version. App Store apps run in a sandbox and can't add a command to your Terminal."
 image = "images/website-cli_1440x1080.webp"
 alt = "Bukku's command output in Terminal"
 
